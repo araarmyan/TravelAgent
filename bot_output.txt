@@ -1,0 +1,18 @@
+🚀 TravelAgent starting...
+📱 Telegram bot initializing...
+🌐 Tourvisor browser automation ready
+🧠 LLM provider: Ollama (qwen3:8b)
+
+✅ TravelAgent is running!
+💬 Talk to the bot on Telegram
+   Use /start to begin, or just send a travel query.
+
+📋 Available features:
+   • Natural language queries in Russian
+   • Automatic parameter clarification
+   • Tour search via Tourvisor
+   • Price in USD with currency conversion
+   • Child age consideration
+   • Default departure city: Ташкент
+
+❌ Failed to start TravelAgent: Request path contains unescaped characters

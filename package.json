@@ -1,0 +1,24 @@
+{
+  "name": "travelagent",
+  "version": "1.0.0",
+  "description": "Local AI travel agent for Tourvisor",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "build": "npm test",
+    "start": "node index.js",
+    "dev": "node --watch src/telegram/index.js"
+  },
+  "devDependencies": {
+    "@babel/preset-env": "^7.20.0",
+    "@babel/register": "^8.1.5",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^30.5.2",
+    "playwright": "^1.65.2"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "node-fetch": "^2.7.0",
+    "p-timeout": "^8.1.0"
+  }
+}

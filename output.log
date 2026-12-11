@@ -1,0 +1,17 @@
+file:///D:/JavaProjects/TravelAgent/TravelAgent/src/ai/ollamaClient.js:130
+class OllamaProvider extends LlmProvider {
+                             ^
+
+ReferenceError: LlmProvider is not defined
+    at file:///D:/JavaProjects/TravelAgent/TravelAgent/src/ai/ollamaClient.js:130:30
+    at #evaluateSync (node:internal/modules/esm/module_job:702:24)
+    at ModuleJobSync.runSync (node:internal/modules/esm/module_job:717:43)
+    at ModuleLoader.importSyncForRequire (node:internal/modules/esm/loader:356:47)
+    at loadESMFromCJS (node:internal/modules/cjs/loader:1786:24)
+    at Module._compile (node:internal/modules/cjs/loader:1950:5)
+    at Object..js (node:internal/modules/cjs/loader:2108:10)
+    at Module.load (node:internal/modules/cjs/loader:1690:32)
+    at Module._load (node:internal/modules/cjs/loader:1480:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)
+
+Node.js v26.14.0

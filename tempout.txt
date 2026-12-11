@@ -1,0 +1,6 @@
+🚀 TravelAgent starting...
+📱 Telegram bot initializing...
+🌐 Tourvisor browser automation ready
+🧠 LLM provider: Ollama (qwen3:8b)
+
+❌ Failed to start TravelAgent: ClarificationManager is not defined
